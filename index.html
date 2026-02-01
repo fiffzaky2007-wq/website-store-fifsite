@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>FIFF PROVIDER SERVER</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+  <!-- Top Glow -->
+  <div class="bg-glow"></div>
+
+  <!-- NAV -->
+  <header class="nav">
+    <div class="brand">
+      <div class="brand-mark">FIFF</div>
+      <div class="brand-sub">PROVIDER SERVER</div>
+    </div>
+
+    <nav class="nav-links">
+      <a href="#services">Services</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <a class="nav-cta" href="https://t.me/fifonemsg" target="_blank" rel="noreferrer">Contact Admin</a>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-inner">
+      <div class="badge">⚡ Premium Infra • Secure • Fast</div>
+      <h1>Build Your Server Like a Pro.</h1>
+      <p>
+        VPS Hosting • Panel Pterodactyl • Bot Automation <br/>
+        Dark-elite look, clean system, and smooth experience.
+      </p>
+
+      <div class="hero-actions">
+        <button class="btn-primary" onclick="scrollToSection('services')">Explore Services</button>
+        <button class="btn-ghost" onclick="openTelegram()">Chat Admin</button>
+      </div>
+
+      <div class="hero-mini">
+        <div class="mini-card"><span>99.9%</span> Uptime</div>
+        <div class="mini-card"><span>Fast</span> Delivery</div>
+        <div class="mini-card"><span>Secure</span> Setup</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section id="services" class="section">
+    <div class="section-head">
+      <h2>Our Services</h2>
+      <p>Tap a card to see price list & details.</p>
+    </div>
+
+    <div class="grid">
+      <!-- VPS -->
+      <button class="card card-click" onclick="goPage('vps')" aria-label="VPS Hosting">
+        <div class="card-top">
+          <div class="icon">🚀</div>
+          <div class="card-title">VPS Hosting</div>
+        </div>
+        <div class="card-desc">Fast, stable, scalable cloud server with premium setup.</div>
+        <div class="card-foot">
+          <span class="chip">DigitalOcean</span>
+          <span class="chip">Premium</span>
+          <span class="chip">Warranty</span>
+          <span class="arrow">View Price →</span>
+        </div>
+      </button>
+
+      <!-- PANEL -->
+      <button class="card card-click" onclick="goPage('panel')" aria-label="Panel Setup">
+        <div class="card-top">
+          <div class="icon">🧩</div>
+          <div class="card-title">Panel Setup</div>
+        </div>
+        <div class="card-desc">Pterodactyl panel private, protected, and optimized.</div>
+        <div class="card-foot">
+          <span class="chip">Private</span>
+          <span class="chip">Protect ON</span>
+          <span class="chip">No Lag</span>
+          <span class="arrow">View Price →</span>
+        </div>
+      </button>
+
+      <!-- BOT -->
+      <button class="card card-click" onclick="goPage('bot')" aria-label="Bot System">
+        <div class="card-top">
+          <div class="icon">🤖</div>
+          <div class="card-title">Bot System</div>
+        </div>
+        <div class="card-desc">Telegram & WhatsApp automation. Custom features on request.</div>
+        <div class="card-foot">
+          <span class="chip">Custom</span>
+          <span class="chip">Automation</span>
+          <span class="chip">Admin Build</span>
+          <span class="arrow">View Details →</span>
+        </div>
+      </button>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="section soft">
+    <div class="section-head">
+      <h2>Why Choose FIFF?</h2>
+      <p>Clean build. Elite vibe. Real performance.</p>
+    </div>
+
+    <div class="about-grid">
+      <div class="about-card">
+        <h3>🛡️ Secure by Default</h3>
+        <p>Protected setup, safer configurations, and stable environment for your workload.</p>
+      </div>
+      <div class="about-card">
+        <h3>⚡ Performance Focused</h3>
+        <p>Optimized system, efficient resources, and smooth runtime.</p>
+      </div>
+      <div class="about-card">
+        <h3>🧠 Admin Support</h3>
+        <p>Need help? Admin can guide & handle technical setup for you.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="section">
+    <div class="contact-box">
+      <div>
+        <h2>Ready to Order?</h2>
+        <p>Click below to contact admin & place your order.</p>
+      </div>
+      <div class="contact-actions">
+        <button class="btn-primary" onclick="openTelegram()">t.me/fifonemsg</button>
+        <button class="btn-ghost" onclick="goPage('vps')">See VPS Price</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- PAGES (Hidden / Switching) -->
+  <section id="page" class="page-wrap">
+    <div class="page-top">
+      <button class="back" onclick="goHome()">← Back</button>
+      <div class="page-title" id="pageTitle">Title</div>
+      <button class="copy" onclick="copyText()">Copy</button>
+    </div>
+
+    <div class="page-card">
+      <pre class="page-pre" id="pageContent"></pre>
+
+      <div class="page-actions">
+        <a class="btn-primary link-btn" href="https://t.me/fifonemsg" target="_blank" rel="noreferrer">Contact Admin</a>
+        <button class="btn-ghost" onclick="goHome()">Back to Home</button>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div>© 2026 FIFF PROVIDER SERVER</div>
+    <div class="muted">Fast • Stable • Secure</div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
